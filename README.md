@@ -6,9 +6,5 @@ $\color{#88612e}\text{I}$ $\color{#A37F48}\text{love}$ $\color{#BC9D64}\text{him
 
 $\color{#88612e}\text{}$ $\color{#A37F48}\text{}$ $\color{#BC9D64}\text{}$ $\color{#A37F48}\text{}$ $\color{#88612e}\text{}$
 
-<details>
-  <summary>$\color{#A37F48}\text{About}$ 
-  $\color{#bc9d64}\text{me}$</summary>
-<details>
 
 </div>
